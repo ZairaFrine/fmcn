@@ -1,0 +1,256 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  display: flex;
+}
+#sidebar {
+  width: 340px;
+  background: #f8f9fa;
+  border-right: 1px solid #d9d9d9;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow: auto;
+}
+.sidebar-header {
+  margin-bottom: 20px;
+}
+.sidebar-header h2 {
+  margin: 0;
+  color: #146c43;
+}
+.sidebar-header span {
+  color: #666;
+  font-size: 14px;
+}
+.sidebar-logo{
+    width:120px;
+    max-width:100%;
+    height:auto;
+    margin-bottom:15px;
+}
+.panel {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.08);
+}
+.panel h3 {
+  margin-top: 0;
+  color: #146c43;
+  font-size: 17px;
+}
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  user-select: none;
+  margin-top: 10px;
+}
+.checkbox-item input {
+  width: 18px;
+  height: 18px;
+}
+.info-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 4px;
+}
+.info-label i {
+  width: 18px;
+  color: #146c43;
+}
+.info-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #146c43;
+  margin-bottom: 6px;
+}
+.info-title i {
+  color: #146c43;
+}
+.info-subtitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #777;
+  margin-bottom: 20px;
+}
+.info-subtitle i {
+  color: #777;
+}
+.info-card {
+  background: #f7f7f7;
+  border-left: 4px solid #146c43;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+  transition: 0.2s;
+}
+.info-card:hover {
+  transform: translateX(2px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+.info-value {
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+  word-break: break-word;
+}
+#map {
+  flex: 1;
+  height: 100vh;
+}
+h2 {
+  margin-top: 0;
+}
+
+
+
+.leaflet-popup-content-wrapper {
+  border-radius: 12px;
+  padding: 0;
+  overflow: hidden;
+}
+.leaflet-popup-content {
+  margin: 0 !important;
+  min-width: 220px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.popup-header {
+  background: #146c43;
+  color: #fff;
+  padding: 12px 15px;
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.popup-body {
+  padding: 15px;
+  background: #fff;
+}
+.popup-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  color: #444;
+}
+.popup-row:last-child {
+  margin-bottom: 0;
+}
+.popup-row i {
+  width: 18px;
+  color: #146c43;
+}
+.popup-value {
+  font-weight: bold;
+}
+.leaflet-popup-tip {
+  background: white;
+}
+
+
+
+.estado-tooltip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #146c43;
+}
+.estado-tooltip i {
+  color: #146c43;
+}
+
+
+
+.info-empty {
+  margin-top: 40px;
+  text-align: center;
+  color: #777;
+}
+.info-empty i {
+  font-size: 55px;
+  color: #bdbdbd;
+  margin-bottom: 15px;
+}
+.info-empty h3 {
+  margin-bottom: 10px;
+}
+.info-empty p {
+  line-height: 1.5em;
+}
+
+
+
+
+.info-header {
+  color: white;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 18px;
+}
+.info-header-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  font-weight: bold;
+}
+.info-header-subtitle {
+  margin-top: 8px;
+  opacity: 0.9;
+  font-size: 14px;
+}
+/* Tema Estado */
+.theme-state {
+  background: #1565c0;
+}
+/* Tema ANP */
+.theme-anp {
+  background: #2e7d32;
+}
+.info-badge {
+  display: inline-block;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+  font-size: 14px;
+}
+.legend-color {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  display: inline-block;
+}

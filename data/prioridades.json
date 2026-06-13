@@ -1,0 +1,4415 @@
+{
+    "ANP00907227": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "CORREDOR CENTRAL VALLARTA-PUNTA LAGUNA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00706228": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Cuetzalan"
+        ],
+        "aica": [
+            "CUETZALAN"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00907229": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00807230": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Sierra sur y costa de Oaxaca"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP09703231": {
+        "score": 25,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ISLAS DE LA SONDA DE CAMPECHE",
+            "ISLAS DE LA SONDA DE CAMPECHE"
+        ],
+        "detalle": [
+            {
+                "concepto": "Superficie > 500,000 ha",
+                "puntos": 10
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00201110": {
+        "score": 70,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Gran Desierto de Altar-El Pinacate",
+            "Delta del río Colorado"
+        ],
+        "aica": [
+            "DELTA DEL RIO COLORADO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Superficie > 500,000 ha",
+                "puntos": 10
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00103157": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ARCHIPIELAGO SALSIPUEDES"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00101163": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierras La Libertad-La Asamblea"
+        ],
+        "aica": [
+            "ISLA ANGEL DE LA GUARDA",
+            "ARCHIPIELAGO BAHIA DE LOS ANGELES"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00907160": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Zonas forestales de Quintana Roo",
+            "Sur del Punto Put"
+        ],
+        "aica": [
+            "SIERRA DE TICUL-PUNTO PUT",
+            "CORREDOR CALAKMUL-SIAN KA'AN"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00107177": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ENSENADA DE LA PAZ"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00503033": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00803023": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierras del norte de Oaxaca-Mixe"
+        ],
+        "aica": [
+            "SIERRA NORTE"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00804105": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Lacandona"
+        ],
+        "aica": [
+            "MONTES AZULES"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00703025": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "RIO METLAC"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00407118": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Cañón de Santa Elena"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00506046": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra Fría"
+        ],
+        "aica": [
+            "SIERRA FRIA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00406047": {
+        "score": 45,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra El Burro-río San Rodrigo",
+            "Sierra Maderas del Carmen",
+            "Cuenca del río Sabinas",
+            "Cinco Manantiales",
+            "Sierras La Encantada-Santa Rosa",
+            "Sierra de La Madera",
+            "Cuatrociénegas",
+            "Sierra La Fragua"
+        ],
+        "aica": [
+            "SIERRA DEL BURRO",
+            "NACIMIENTO RIO SABINAS-SURESTE SIERRA DE SANTA ROSA",
+            "PRESA VENUSTIANO CARRANZA",
+            "CUATRO CIENEGAS"
+        ],
+        "detalle": [
+            {
+                "concepto": "Superficie > 500,000 ha",
+                "puntos": 10
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00406048": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "El Potosí-Cumbres de Monterrey"
+        ],
+        "aica": [
+            "SIERRA DE ARTEAGA",
+            "AREA NATURAL SIERRA ZAPALINAME",
+            "EL POTOSI"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00307024": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Bavispe-El Tigre",
+            "Cuenca del río Chico-Sirupa"
+        ],
+        "aica": [
+            "BASERAC-SIERRA TABACO-RIO BAVISPE"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00303067": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Bassaseachic"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00707166": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Lacandona"
+        ],
+        "aica": [
+            "SIERRA DE TABASCO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00503005": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00603028": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00404103": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "El Potosí-Cumbres de Monterrey"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00603019": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00501112": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Chamela-Cabo Corrientes"
+        ],
+        "aica": [
+            "CHAMELA-CUITZMALA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00807106": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Lacandona"
+        ],
+        "aica": [
+            "MONTES AZULES"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00607154": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00703017": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Pico de Orizaba-Cofre de Perote"
+        ],
+        "aica": [
+            "CENTRO DE VERACRUZ"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00103052": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra de Juárez"
+        ],
+        "aica": [
+            "SIERRA JUAREZ"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00607099": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Ajusco-Chichinautzin"
+        ],
+        "aica": [
+            "SUR DEL VALLE DE MEXICO",
+            "CANON DE LOBOS"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00903127": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "CORREDOR CENTRAL VALLARTA-PUNTA LAGUNA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00303037": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra del Nido-Pastizal de Flores Magón"
+        ],
+        "aica": [
+            "SIERRA DEL NIDO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00603011": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Ajusco-Chichinautzin"
+        ],
+        "aica": [
+            "SUR DEL VALLE DE MEXICO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00603001": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Ajusco-Chichinautzin"
+        ],
+        "aica": [
+            "SUR DEL VALLE DE MEXICO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00603044": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00603075": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00603030": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00507073": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Manantlán-Volcán de Colima"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00201111": {
+        "score": 70,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Gran Desierto de Altar-El Pinacate",
+            "Delta del río Colorado"
+        ],
+        "aica": [
+            "RESERVA EL PINACATE Y GRAN DESIERTO DE ALTAR"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Superficie > 500,000 ha",
+                "puntos": 10
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00403029": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00603016": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00603015": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Ajusco-Chichinautzin"
+        ],
+        "aica": [
+            "SUR DEL VALLE DE MEXICO",
+            "CANON DE LOBOS"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00101100": {
+        "score": 70,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "El Vizcaíno-El Barril"
+        ],
+        "aica": [
+            "COMPLEJO LAGUNAR OJO DE LIEBRE",
+            "ISLA NATIVIDAD",
+            "OASIS SAN IGNACIO",
+            "COMPLEJO LAGUNAR SAN IGNACIO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Superficie > 500,000 ha",
+                "puntos": 10
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00603053": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00603004": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "GRUTAS DE CACAHUAMILPA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00803134": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Sierra sur y costa de Oaxaca"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00603009": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Ajusco-Chichinautzin"
+        ],
+        "aica": [
+            "SUR DEL VALLE DE MEXICO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00503034": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00903131": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ISLA CONTOY"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00101158": {
+        "score": 40,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ISLA GUADALUPE"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00503065": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ISLA ISABEL"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00201153": {
+        "score": 40,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ISLA SAN PEDRO MARTIR"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00508152": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Chamela-Cabo Corrientes"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00603002": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra Nevada"
+        ],
+        "aica": [
+            "VOLCANES IZTACCIHUATL-POPOCATEPETL"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00301174": {
+        "score": 70,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra de San Luis-Janos",
+            "Bavispe-El Tigre"
+        ],
+        "aica": [
+            "JANOS-NUEVO CASAS GRANDES",
+            "BASERAC-SIERRA TABACO-RIO BAVISPE",
+            "MESA DE GUACAMAYAS"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Superficie > 500,000 ha",
+                "puntos": 10
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00507061": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00801108": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Lacandona"
+        ],
+        "aica": [
+            "MONTES AZULES"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00803020": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Bajo río Verde-Chacahua"
+        ],
+        "aica": [
+            "LAGUNA DE CHACAHUA-PASTORIA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00603013": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Ajusco-Chichinautzin"
+        ],
+        "aica": [
+            "SUR DEL VALLE DE MEXICO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00506098": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00603027": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "SUR DEL VALLE DE MEXICO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00603007": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Sierra Gorda-río Moctezuma"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00403039": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00603026": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00407119": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra Maderas del Carmen",
+            "Cuenca del río Sabinas",
+            "Sierras La Encantada-Santa Rosa"
+        ],
+        "aica": [
+            "SIERRA MADERAS DEL CARMEN"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00603031": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "La Malinche"
+        ],
+        "aica": [
+            "LA MALINCHE"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00907165": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "CORREDOR CENTRAL VALLARTA-PUNTA LAGUNA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00401060": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Mapimí"
+        ],
+        "aica": [
+            "MAPIMI"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00501175": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Marismas Nacionales"
+        ],
+        "aica": [
+            "MARISMAS NACIONALES"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00207145": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00603021": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00801056": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Lacandona"
+        ],
+        "aica": [
+            "MONTES AZULES"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00807136": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Lacandona"
+        ],
+        "aica": [
+            "MONTES AZULES"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00407168": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Cañón de Santa Elena"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00907151": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "CORREDOR CENTRAL VALLARTA-PUNTA LAGUNA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00803071": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00307035": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Bassaseachic",
+            "Alta Tarahumara-Barrancas"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00703014": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Pico de Orizaba-Cofre de Perote"
+        ],
+        "aica": [
+            "RIO METLAC"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00507040": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Tancítaro"
+        ],
+        "aica": [
+            "TANCITARO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00503050": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Sierra de Chincua"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00901139": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Dzilam-Ría Lagartos-Yum Balam"
+        ],
+        "aica": [
+            "RIA LAGARTOS"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00404173": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Cañón de Santa Elena",
+            "Sierra Maderas del Carmen"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00603036": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00207125": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra Álamos-El Cuchujaqui"
+        ],
+        "aica": [
+            "ALAMOS-RIO MAYO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00601142": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierras de Taxco-Huautla"
+        ],
+        "aica": [
+            "SIERRA DE HUAUTLA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00303146": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra de Órganos"
+        ],
+        "aica": [
+            "SIERRA DE ORGANOS"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00103045": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra de San Pedro Mártir"
+        ],
+        "aica": [
+            "SIERRA SAN PEDRO MARTIR"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00401113": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra Abra-Tanchipa"
+        ],
+        "aica": [
+            "SIERRA DEL ABRA-TANCHIPA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00601161": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra Gorda-río Moctezuma"
+        ],
+        "aica": [
+            "RESERVA DE LA BIOSFERA SIERRA GORDA",
+            "SOTANO DEL BARRO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00101114": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra de La Laguna"
+        ],
+        "aica": [
+            "SIERRA DE LA LAGUNA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00407072": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00707169": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00901170": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Dzilam-Ría Lagartos-Yum Balam"
+        ],
+        "aica": [
+            "YUM-BALAM"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00603070": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00307018": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Bassaseachic"
+        ],
+        "aica": [
+            "MADERAS CHIHUAHUA",
+            "ALAMOS-RIO MAYO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00107063": {
+        "score": 45,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Valle de los Cirios",
+            "Sierras La Libertad-La Asamblea",
+            "El Vizcaíno-El Barril"
+        ],
+        "aica": [
+            "SISTEMA SAN LUIS GONZAGA",
+            "ARCHIPIELAGO BAHIA DE LOS ANGELES",
+            "COMPLEJO LAGUNAR OJO DE LIEBRE"
+        ],
+        "detalle": [
+            {
+                "concepto": "Superficie > 500,000 ha",
+                "puntos": 10
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00108171": {
+        "score": 40,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            }
+        ]
+    },
+    "ANP00503006": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Manantlán-Volcán de Colima"
+        ],
+        "aica": [
+            "NEVADO DE COLIMA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00801155": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Tacaná-Boquerón"
+        ],
+        "aica": [
+            "EL TACANA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00603022": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00804140": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "SIERRA NORTE"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00804107": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Lacandona"
+        ],
+        "aica": [
+            "MONTES AZULES"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00907115": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Dzilam-Ría Lagartos-Yum Balam"
+        ],
+        "aica": [
+            "YUM-BALAM",
+            "RIA LAGARTOS"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00501164": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Infiernillo"
+        ],
+        "aica": [
+            "CUENCA BAJA DEL BALSAS",
+            "TUMBISCATIO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00806058": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Selva Zoque-La Sepultura",
+            "El Triunfo-La Encrucijada-Palo Blanco"
+        ],
+        "aica": [
+            "EL TRIUNFO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00706032": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Bosques Mesófilos de la Sierra Madre Oriental"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00607003": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Nevado de Toluca"
+        ],
+        "aica": [
+            "SIERRA DE TAXCO-NEVADO DE TOLUCA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00601130": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra Gorda-río Moctezuma"
+        ],
+        "aica": [
+            "RESERVA DE LA BIOSFERA SIERRA GORDA",
+            "SOTANO DEL BARRO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00601143": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra de Chincua"
+        ],
+        "aica": [
+            "SIERRA CHINCUA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00603041": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra de Chincua"
+        ],
+        "aica": [
+            "SIERRA CHINCUA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00901132": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sian Ka'an-Uaymil-Xcalak"
+        ],
+        "aica": [
+            "SIAN KA'AN"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00103124": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00903117": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ARRECIFE ALACRANES"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00103129": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ARCHIPIELAGO LORETO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00807167": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "TLAXIACO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00107055": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00407120": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra de La Madera",
+            "Cuatrociénegas"
+        ],
+        "aica": [
+            "CUATRO CIENEGAS"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00403144": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "El Potosí-Cumbres de Monterrey"
+        ],
+        "aica": [
+            "SIERRA DE ARTEAGA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00603074": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00403008": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Sierra de Álvarez"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00801102": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "El Triunfo-La Encrucijada-Palo Blanco"
+        ],
+        "aica": [
+            "EL TRIUNFO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00501147": {
+        "score": 50,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ISLAS MARIAS",
+            "ISLAS MARIAS",
+            "ISLAS MARIAS",
+            "ISLAS MARIAS",
+            "ISLAS MARIAS"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Superficie > 500,000 ha",
+                "puntos": 10
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00503159": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ISLAS MARIETAS"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00801122": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "El Triunfo-La Encrucijada-Palo Blanco"
+        ],
+        "aica": [
+            "LA ENCRUCIJADA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00801123": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Selva Zoque-La Sepultura"
+        ],
+        "aica": [
+            "LA SEPULTURA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00707116": {
+        "score": 45,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Pantanos de Centla",
+            "Lagunas de Catazajá-Emiliano Zapata"
+        ],
+        "aica": [
+            "LAGUNA DE TERMINOS",
+            "PANTANOS DE CENTLA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Superficie > 500,000 ha",
+                "puntos": 10
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00707156": {
+        "score": 45,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Laguna Madre",
+            "Rancho Nuevo"
+        ],
+        "aica": [
+            "DELTA DEL RIO BRAVO",
+            "LAGUNA MADRE",
+            "DESEMBOCADURA DEL RIO SOTO LA MARINA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Superficie > 500,000 ha",
+                "puntos": 10
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00901148": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Petenes-Ría Celestum"
+        ],
+        "aica": [
+            "RIA CELESTUN",
+            "LOS PETENES"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00901141": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Petenes-Ría Celestum"
+        ],
+        "aica": [
+            "LOS PETENES"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00807137": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Lacandona"
+        ],
+        "aica": [
+            "MONTES AZULES"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00601149": {
+        "score": 45,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Bosques Mesófilos de la Sierra Madre Oriental"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00701104": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Pantanos de Centla"
+        ],
+        "aica": [
+            "LAGUNA DE TERMINOS",
+            "PANTANOS DE CENTLA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00801077": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Selva Zoque-La Sepultura"
+        ],
+        "aica": [
+            "EL OCOTE",
+            "CORREDOR LAGUNA BELGICA-SIERRA LIMON-CANON SUMIDERO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00901078": {
+        "score": 70,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sian Ka'an-Uaymil-Xcalak",
+            "Zonas forestales de Quintana Roo"
+        ],
+        "aica": [
+            "SIAN KA'AN"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Superficie > 500,000 ha",
+                "puntos": 10
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00501096": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Manantlán-Volcán de Colima"
+        ],
+        "aica": [
+            "SIERRA DE MANANTLAN"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00601135": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Valle de Tehuacán-Cuicatlán",
+            "Sierras del norte de Oaxaca-Mixe"
+        ],
+        "aica": [
+            "VALLE DE TEHUACAN - CUICATLAN",
+            "SIERRA NORTE",
+            "VALLE DE TEHUACAN-SIERRA NORTE",
+            "VALLE DE TEHUACAN-SIERRA NORTE"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00907121": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sian Ka'an-Uaymil-Xcalak",
+            "Zonas forestales de Quintana Roo"
+        ],
+        "aica": [
+            "SIAN KA'AN",
+            "CORREDOR CALAKMUL-SIAN KA'AN",
+            "UYUMIL C'EH"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00606043": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra de Chincua",
+            "Nevado de Toluca"
+        ],
+        "aica": [
+            "SIERRA CHINCUA",
+            "SIERRA DE TAXCO-NEVADO DE TOLUCA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00903150": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Sian Ka'an-Uaymil-Xcalak"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00903128": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ISLA COZUMEL"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00901126": {
+        "score": 25,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            }
+        ]
+    },
+    "ANP00907176": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ISLA COZUMEL"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00903133": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "CORREDOR CENTRAL VALLARTA-PUNTA LAGUNA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00101054": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "El Vizcaíno-El Barril"
+        ],
+        "aica": [
+            "COMPLEJO LAGUNAR OJO DE LIEBRE"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00703109": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "CENTRO DE VERACRUZ"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00307178": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Guadalupe y Calvo-Mohinora"
+        ],
+        "aica": [
+            "PERICOS"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00603064": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00903097": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00103162": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ISLA ESPIRITU SANTO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00101179": {
+        "score": 70,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "El Vizcaíno-El Barril",
+            "Planicies de Magdalena"
+        ],
+        "aica": [
+            "ISLAS CORONADO",
+            "ISLAS CORONADO",
+            "BAHIA TODOS SANTOS",
+            "AREA SAN QUINTIN",
+            "ISLA SAN JERONIMO",
+            "ISLA CEDROS",
+            "ISLA BENITOS",
+            "COMPLEJO LAGUNAR OJO DE LIEBRE",
+            "BAHIA MAGDALENA-ALMEJAS"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Superficie > 500,000 ha",
+                "puntos": 10
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00701180": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra de Tamaulipas",
+            "Cenotes de Aldama"
+        ],
+        "aica": [
+            "SIERRA DE TAMAULIPAS"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00901181": {
+        "score": 70,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Dzilam-Ría Lagartos-Yum Balam",
+            "Sian Ka'an-Uaymil-Xcalak"
+        ],
+        "aica": [
+            "YUM-BALAM",
+            "ISLA CONTOY",
+            "ISLA COZUMEL",
+            "SIAN KA'AN"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Superficie > 500,000 ha",
+                "puntos": 10
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00507076": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00207038": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Cananea-San Pedro",
+            "Sierras Los Ajos-Buenos Aires-La Púrica",
+            "Bavispe-El Tigre"
+        ],
+        "aica": [
+            "SISTEMA DE SIERRAS DE LA SIERRA MADRE OCCIDENTAL",
+            "BASERAC-SIERRA TABACO-RIO BAVISPE"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP85101182": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Superficie > 500,000 ha",
+                "puntos": 10
+            }
+        ]
+    },
+    "ANP00103183": {
+        "score": 25,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ISLAS REVILLAGIGEDO",
+            "ISLAS REVILLAGIGEDO",
+            "ISLAS REVILLAGIGEDO",
+            "ISLAS REVILLAGIGEDO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Superficie > 500,000 ha",
+                "puntos": 10
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP02107057": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Delta del río Colorado",
+            "Bahía de San Jorge",
+            "Las Bocas",
+            "Marismas Topolobampo-Caimanero"
+        ],
+        "aica": [
+            "DELTA DEL RIO COLORADO",
+            "BAHIA E ISLAS DE SAN JORGE",
+            "SISTEMA SAN LUIS GONZAGA",
+            "ISLA ANGEL DE LA GUARDA",
+            "ISLA TIBURON-CANAL EL INFIERNILLO-ESTERO SANTA CRUZ",
+            "ARCHIPIELAGO BAHIA DE LOS ANGELES",
+            "ARCHIPIELAGO SALSIPUEDES",
+            "ISLA SAN PEDRO MARTIR",
+            "ISLA SAN PEDRO NOLASCO",
+            "ESTERO DEL SOLDADO",
+            "SISTEMA GUASIMAS",
+            "SISTEMA ALGODONES",
+            "SISTEMA LA LUNA",
+            "ESTERO LOBOS",
+            "ISLA SAN MARCOS",
+            "ISLA SANTA INES",
+            "SISTEMA TOBARI",
+            "ZONAS HUMEDAS YAVAROS",
+            "ISLA SAN ILDEFONSO",
+            "AGIABAMPO",
+            "ARCHIPIELAGO LORETO",
+            "BAHIA LECHUGUILLA",
+            "BAHIA NAVACHISTE",
+            "ARCHIPIELAGO SAN JOSE",
+            "BAHIA SANTA MARIA",
+            "ISLA ESPIRITU SANTO",
+            "ENSENADA PABELLONES",
+            "ISLA CERRALVO",
+            "MARISMAS NACIONALES",
+            "ISLAS MARIAS",
+            "ISLAS MARIAS",
+            "ISLAS MARIAS",
+            "ISLAS MARIAS",
+            "ISLAS MARIAS"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00407068": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Sierra de Álvarez"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00701138": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra de los Tuxtlas-Laguna del Ostión"
+        ],
+        "aica": [
+            "LOS TUXTLAS"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00307172": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Médanos de Samalayuca"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00807062": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00407184": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00403010": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00606185": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "LAGO DE TEXCOCO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00907186": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00803051": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "El Momón-Montebello"
+        ],
+        "aica": [
+            "LAGOS DE MONTEBELLO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00503042": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00903069": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00606187": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00207200": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Marismas Nacionales"
+        ],
+        "aica": [
+            "MARISMAS NACIONALES"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00607188": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00907189": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00103190": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra La Giganta"
+        ],
+        "aica": [
+            "SIERRA LA GIGANTA",
+            "ARCHIPIELAGO LORETO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00103192": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "San Telmo-San Quintín"
+        ],
+        "aica": [
+            "AREA SAN QUINTIN"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00603193": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00907194": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ISLA COZUMEL"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00907195": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00807196": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Sierra sur y costa de Oaxaca"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00803197": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Sierra sur y costa de Oaxaca"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00907198": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00803199": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Sierra sur y costa de Oaxaca"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00901201": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Silvituc-Calakmul"
+        ],
+        "aica": [
+            "CALAKMUL"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00907202": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Silvituc-Calakmul"
+        ],
+        "aica": [
+            "SIERRA DE TICUL-PUNTO PUT",
+            "CALAKMUL"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00701203": {
+        "score": 25,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            }
+        ]
+    },
+    "ANP00901101": {
+        "score": 70,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sur del Punto Put",
+            "Silvituc-Calakmul",
+            "Río Hondo"
+        ],
+        "aica": [
+            "SIERRA DE TICUL-PUNTO PUT",
+            "CORREDOR CALAKMUL-SIAN KA'AN",
+            "CALAKMUL",
+            "SUR DE QUINTANA ROO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Superficie > 500,000 ha",
+                "puntos": 10
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00208204": {
+        "score": 40,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            }
+        ]
+    },
+    "ANP00708205": {
+        "score": 40,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            }
+        ]
+    },
+    "ANP00808206": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Sierra sur y costa de Oaxaca"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00903207": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00808208": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Sierra sur y costa de Oaxaca"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00807216": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00507217": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00708209": {
+        "score": 40,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            }
+        ]
+    },
+    "ANP00501218": {
+        "score": 45,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Sierra Vallejo-río Ameca"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00308219": {
+        "score": 75,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Babícora"
+        ],
+        "aica": [
+            "CEBADILLAS"
+        ],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00601220": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra Madre del Sur de Guerrero"
+        ],
+        "aica": [
+            "SIERRA DE ATOYAC"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00407221": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Tokio"
+        ],
+        "aica": [
+            "PRADERA DE TOKIO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00907222": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "CORREDOR CENTRAL VALLARTA-PUNTA LAGUNA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00703210": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Bosques Mesófilos de la Sierra Madre Oriental"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00606223": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "CIENEGA DE TLAHUAC"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00706224": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "RIO METLAC"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00908211": {
+        "score": 40,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            }
+        ]
+    },
+    "ANP00903212": {
+        "score": 10,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Superficie > 500,000 ha",
+                "puntos": 10
+            }
+        ]
+    },
+    "ANP00508213": {
+        "score": 40,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            }
+        ]
+    },
+    "ANP00503214": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ISLA ISABEL"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00808215": {
+        "score": 40,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            }
+        ]
+    },
+    "ANP00301059": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Guacamayita",
+            "La Michilía"
+        ],
+        "aica": [
+            "LA MICHILIA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Reserva de la Biosfera",
+                "puntos": 25
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP05306049": {
+        "score": 45,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Guacamayita",
+            "La Michilía",
+            "Cuenca del río Jesús María",
+            "Sierra Fría",
+            "Sierra Los Huicholes",
+            "Sierra de Morones",
+            "Sierra Vallejo-río Ameca"
+        ],
+        "aica": [
+            "LA MICHILIA",
+            "SIERRA DE VALPARAISO",
+            "GUACAMAYITA",
+            "SIERRA FRIA",
+            "EL CARRICITO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Superficie > 500,000 ha",
+                "puntos": 10
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00708080": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Rancho Nuevo",
+            "Laguna de San Andrés"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00508081": {
+        "score": 40,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            }
+        ]
+    },
+    "ANP00508082": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Sierra de Coalcomán"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00508083": {
+        "score": 75,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Chamela-Cabo Corrientes"
+        ],
+        "aica": [
+            "CHAMELA-CUITZMALA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00808084": {
+        "score": 75,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Bajo río Verde-Chacahua"
+        ],
+        "aica": [
+            "LAGUNA DE CHACAHUA-PASTORIA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00208085": {
+        "score": 40,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            }
+        ]
+    },
+    "ANP00808086": {
+        "score": 40,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            }
+        ]
+    },
+    "ANP00908087": {
+        "score": 75,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Dzilam-Ría Lagartos-Yum Balam"
+        ],
+        "aica": [
+            "RIA LAGARTOS"
+        ],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00908088": {
+        "score": 55,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ISLA CONTOY"
+        ],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00208089": {
+        "score": 55,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "SISTEMA LAGUNARIO HUIZACHE-CAIMANERO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00508090": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Chamela-Cabo Corrientes"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00508091": {
+        "score": 60,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Chamela-Cabo Corrientes"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00508092": {
+        "score": 75,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra de Coalcomán"
+        ],
+        "aica": [
+            "COALCOMAN-POMARO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00508093": {
+        "score": 75,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Sierra de Coalcomán"
+        ],
+        "aica": [
+            "COALCOMAN-POMARO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00808094": {
+        "score": 40,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            }
+        ]
+    },
+    "ANP00808095": {
+        "score": 40,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            }
+        ]
+    },
+    "ANP00803226": {
+        "score": 20,
+        "prioridad": "BAJA",
+        "intersecta_rtp": true,
+        "intersecta_aica": false,
+        "rtp": [
+            "Sierra sur y costa de Oaxaca"
+        ],
+        "aica": [],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            }
+        ]
+    },
+    "ANP00306225": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00806232": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "La Chacona-Cañón del Sumidero"
+        ],
+        "aica": [
+            "CORREDOR LAGUNA BELGICA-SIERRA LIMON-CANON SUMIDERO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00803066": {
+        "score": 35,
+        "prioridad": "MEDIA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "La Chacona-Cañón del Sumidero"
+        ],
+        "aica": [
+            "CORREDOR LAGUNA BELGICA-SIERRA LIMON-CANON SUMIDERO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00103191": {
+        "score": 15,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": true,
+        "rtp": [],
+        "aica": [
+            "ARCHIPIELAGO LORETO"
+        ],
+        "detalle": [
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    },
+    "ANP00603012": {
+        "score": 0,
+        "prioridad": "BAJA",
+        "intersecta_rtp": false,
+        "intersecta_aica": false,
+        "rtp": [],
+        "aica": [],
+        "detalle": []
+    },
+    "ANP00508079": {
+        "score": 75,
+        "prioridad": "ALTA",
+        "intersecta_rtp": true,
+        "intersecta_aica": true,
+        "rtp": [
+            "Chamela-Cabo Corrientes"
+        ],
+        "aica": [
+            "CHAMELA-CUITZMALA"
+        ],
+        "detalle": [
+            {
+                "concepto": "Santuario",
+                "puntos": 40
+            },
+            {
+                "concepto": "Intersecta RTP",
+                "puntos": 20
+            },
+            {
+                "concepto": "Intersecta AICA",
+                "puntos": 15
+            }
+        ]
+    }
+}
